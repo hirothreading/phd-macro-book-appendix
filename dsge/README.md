@@ -37,7 +37,7 @@ coefficients, whether a stable solution exists and whether it is unique.
 ## Set up
 
 This folder has its own list of packages, because DSGE.jl is large and its registered release
-(1.3.0, November 2021) does not install on Julia 1.12. `Project.toml` takes DSGE.jl and three
+(1.3.0, November 2021) does not install on current versions of Julia. `Project.toml` takes DSGE.jl and three
 packages it needs (ModelConstructors.jl, SMC.jl and StateSpaceRoutines.jl) from the commits
 of their GitHub repositories that do, and `Manifest.toml` records every version. From this folder:
 

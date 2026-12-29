@@ -28,7 +28,7 @@ Without Git: on the [repository's page](https://github.com/hirothreading/phd-mac
 choose Code, then Download ZIP. Unpack the file, and use `cd` to go to the folder that contains
 `build.jl`. Every command below is run from that folder, unless the step says otherwise.
 
-## 2. Install Julia 1.12
+## 2. Install Julia
 
 Install Julia with juliaup, its version manager. On macOS and Linux:
 
@@ -42,17 +42,20 @@ On Windows:
 winget install --name Julia --id 9NJNWW8PVKMN -e -s msstore
 ```
 
-Close the terminal, open a new one, and go back to the folder. This installs the newest Julia.
-The code was written for Julia 1.12, so add that version and make it the default:
+Close the terminal, open a new one, and go back to the folder. Check the version:
 
 ```bash
-juliaup add 1.12
-juliaup default 1.12
 julia --version
 ```
 
-If you want to keep another version as your default, leave out the second line and write
-`julia +1.12` wherever this guide says `julia`.
+This installs the latest Julia, which was 1.13.6 when we wrote this guide (December 2026). The code
+needs version 1.13. If you already have juliaup with an older version, run `juliaup update`. If a
+newer version than 1.13 gives you trouble, go back to ours:
+
+```bash
+juliaup add 1.13
+juliaup default 1.13
+```
 
 ## 3. Install the packages and build a first figure
 
@@ -164,7 +167,7 @@ The model of Smets and Wouters is estimated on US data, so it needs step 4 first
 
 The folder `dsge/` solves the linear models again with the Julia package of the Federal Reserve Bank
 of New York. Its packages are separate from the others and large: allow about 10 minutes and 8 GB of
-disk space. Use Julia 1.12 here: we have not tested these packages with a newer version.
+disk space.
 
 ```bash
 cd dsge
@@ -193,7 +196,7 @@ Change one, include the script again, and call `build_figure()` again.
 | --- | --- |
 | `julia: command not found` | Close the terminal and open a new one after installing Julia |
 | `Package ... is required but does not seem to be installed` | Run the `Pkg.instantiate()` command of step 3 in this folder |
-| A warning that the manifest was resolved with a different Julia version | Use Julia 1.12 (step 2) |
+| A warning that the manifest was resolved with a different Julia version | Use Julia 1.13 (step 2) |
 | `The environment variable FRED_API_KEY is not set` | Set the key in the same terminal in which you run the download (step 4) |
 | `FRED refused the request` | Check that you copied the whole key. If only some series fail, wait a minute and download again |
 | `Left out ...` | The figure needs data that you have not downloaded (steps 4 and 5) |

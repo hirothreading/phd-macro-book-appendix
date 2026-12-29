@@ -11,7 +11,7 @@ free API key for the data, and how to run the models. The rest of this page is a
 
 ## Set up
 
-Install [Julia](https://julialang.org/downloads/) 1.12. All commands on this page
+Install the latest [Julia](https://julialang.org/downloads/), version 1.13 (we use 1.13.6). All commands on this page
 are run from the folder of this README. First install the packages at the versions recorded in
 `Manifest.toml`:
 
