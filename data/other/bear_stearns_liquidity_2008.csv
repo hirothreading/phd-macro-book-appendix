@@ -1,0 +1,26 @@
+# Liquidity pool of the holding company of Bear Stearns, billions of dollars, daily.
+# Source: table in the letter from Christopher Cox, Chairman of the US Securities and Exchange
+# Commission, to the Chairman of the Basel Committee on Banking Supervision, 20 March 2008
+# (SEC press release 2008-48).
+date,liquidity
+2008-02-22,15.0
+2008-02-23,15.0
+2008-02-24,15.0
+2008-02-25,18.0
+2008-02-26,19.0
+2008-02-27,19.0
+2008-02-28,19.0
+2008-02-29,19.0
+2008-03-01,19.0
+2008-03-02,19.0
+2008-03-03,20.0
+2008-03-04,20.1
+2008-03-05,21.0
+2008-03-06,21.0
+2008-03-07,18.0
+2008-03-08,18.0
+2008-03-09,18.0
+2008-03-10,18.1
+2008-03-11,11.5
+2008-03-12,12.4
+2008-03-13,2.0

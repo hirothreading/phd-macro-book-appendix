@@ -1,0 +1,28 @@
+# Lehman Brothers Holdings Inc., consolidated statement of financial condition, 30 November 2007,
+# millions of dollars.
+# Source: Form 10-Q for the quarter ended 31 May 2008, comparative column (US Securities and
+# Exchange Commission, EDGAR, accession number 0001104659-08-045115).
+# side, item: as in the statement. group: the category in the figure.
+side,item,group,amount
+Assets,Cash and cash equivalents,Cash,7286
+Assets,Cash and securities segregated and on deposit for regulatory and other purposes,Other,12743
+Assets,Financial instruments and other inventory positions owned,Long positions,313129
+Assets,Securities purchased under agreements to resell,Collateralised lending,162635
+Assets,Securities borrowed,Collateralised lending,138599
+Assets,"Receivables: brokers, dealers and clearing organizations",Receivables,11005
+Assets,Receivables: customers,Receivables,29622
+Assets,Receivables: others,Receivables,2650
+Assets,"Property, equipment and leasehold improvements",Other,3861
+Assets,Other assets,Other,5406
+Assets,Identifiable intangible assets and goodwill,Other,4127
+Liabilities and equity,Short-term borrowings and current portion of long-term borrowings,Short-term debt and deposits,28066
+Liabilities and equity,Financial instruments and other inventory positions sold but not yet purchased,Short positions,149617
+Liabilities and equity,Securities sold under agreements to repurchase,Collateralised borrowing,181732
+Liabilities and equity,Securities loaned,Collateralised borrowing,53307
+Liabilities and equity,Other secured borrowings,Collateralised borrowing,22992
+Liabilities and equity,"Payables: brokers, dealers and clearing organizations",Payables,3101
+Liabilities and equity,Payables: customers,Payables,61206
+Liabilities and equity,Accrued liabilities and other payables,Payables,16039
+Liabilities and equity,Deposit liabilities at banks,Short-term debt and deposits,29363
+Liabilities and equity,Long-term borrowings,Long-term debt,123150
+Liabilities and equity,Total stockholders' equity,Equity,22490

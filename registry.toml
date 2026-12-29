@@ -1,0 +1,1010 @@
+# One entry per figure or computed table. The entry's name is the ID: it is also the name of
+# the script, of the output file and of the PDF or .tex file that the book includes.
+#
+#   kind     "figure" or "table"
+#   script   path from this folder
+#   chapter  the chapter that uses it
+#   label    its LaTeX label in the book
+#   source   what the figure is based on
+#   fred     the FRED series it reads (leave out if none)
+
+# Chapter 1: introduction
+
+[us_real_gdp_timeseries]
+kind    = "figure"
+script  = "figures/us_real_gdp_timeseries.jl"
+chapter = "ch01"
+label   = "fig: US real GDP"
+source  = "FRED"
+fred    = ["GDPC1", "USREC"]
+
+[us_gdp_loglinear_trend]
+kind    = "figure"
+script  = "figures/us_gdp_loglinear_trend.jl"
+chapter = "ch01"
+label   = "fig: log-linear trend of gdp"
+source  = "FRED; own calculations"
+fred    = ["GDPC1", "USREC"]
+
+[us_gdp_loglinear_deviations]
+kind    = "figure"
+script  = "figures/us_gdp_loglinear_deviations.jl"
+chapter = "ch01"
+label   = "fig: log-linear gdp cycles"
+source  = "FRED; own calculations"
+fred    = ["GDPC1", "USREC"]
+
+[us_gdp_hp_deviations]
+kind    = "figure"
+script  = "figures/us_gdp_hp_deviations.jl"
+chapter = "ch01"
+label   = "fig: HP and linear gdp fluctuations"
+source  = "FRED; own calculations"
+fred    = ["GDPC1", "USREC"]
+
+[us_consumption_investment_hp_deviations]
+kind    = "figure"
+script  = "figures/us_consumption_investment_hp_deviations.jl"
+chapter = "ch01"
+label   = "fig: HP consumption and investment fluctuations"
+source  = "FRED; own calculations"
+fred    = ["PCECC96", "GPDIC1", "USREC"]
+
+[us_gdp_hp_comparisons]
+kind    = "figure"
+script  = "figures/us_gdp_hp_comparisons.jl"
+chapter = "ch01"
+label   = "fig: US GDP and HP trends comparison"
+source  = "FRED; own calculations"
+fred    = ["GDPC1", "USREC"]
+
+[us_gdp_consumption_hp_cycles]
+kind    = "figure"
+script  = "figures/us_gdp_consumption_hp_cycles.jl"
+chapter = "ch01"
+label   = "fig: gdp and consumption HP cycles"
+source  = "FRED; own calculations"
+fred    = ["GDPC1", "PCECC96", "USREC"]
+
+[us_gdp_hp_trendgrowth]
+kind    = "figure"
+script  = "figures/us_gdp_hp_trendgrowth.jl"
+chapter = "ch01"
+label   = "fig:GDP-Trend-Growth"
+source  = "FRED; own calculations"
+fred    = ["GDPC1", "CE16OV", "USREC"]
+
+[us_labour_share]
+kind    = "figure"
+script  = "figures/us_labour_share.jl"
+chapter = "ch01"
+label   = "fig: Labour-Share"
+source  = "Penn World Table 11.0, via FRED"
+fred    = ["LABSHPUSA156NRUG", "USREC"]
+
+[us_consumption_investment_ratios]
+kind    = "figure"
+script  = "figures/us_consumption_investment_ratios.jl"
+chapter = "ch01"
+label   = "fig: consumption-investment-shares"
+source  = "FRED; own calculations"
+fred    = ["GDP", "PCEC", "GPDI", "USREC"]
+
+# Chapter 6: the real business cycle model
+
+[rbc_simulation_output_consumption_investment]
+kind    = "figure"
+script  = "dynare/rbc_baseline/rbc_simulation_output_consumption_investment.jl"
+chapter = "ch06"
+label   = "fig: c5 RBC-Models-Generate-Cycles"
+source  = "Own calculations"
+
+[rbc_simulation_output_tfp]
+kind    = "figure"
+script  = "dynare/rbc_baseline/rbc_simulation_output_tfp.jl"
+chapter = "ch06"
+label   = "fig: c5 RBC-Cycles-Rely-on-Tech"
+source  = "Own calculations"
+
+[rbc_simulation_output_growth_iid_tfp]
+kind    = "figure"
+script  = "dynare/rbc_baseline/rbc_simulation_output_growth_iid_tfp.jl"
+chapter = "ch06"
+label   = "fig: c5 RBCs-Do-Not-Have-Autocorrelation"
+source  = "Own calculations"
+
+[rbc_tfp_shock_irfs]
+kind    = "figure"
+script  = "dynare/rbc_baseline/rbc_tfp_shock_irfs.jl"
+chapter = "ch06"
+label   = "fig: c5 IRFs-to-Technology"
+source  = "Own calculations"
+
+[rbc_model_moments]
+kind    = "table"
+script  = "dynare/rbc_log_leisure/rbc_model_moments.jl"
+chapter = "ch06"
+label   = "tab: c5 RBC-Model-Moments"
+source  = "Own calculations, with the model and calibration of Sims (2017)"
+
+# Chapter 7: solving DSGE models
+
+[growth_policy_linear_vs_vfi]
+kind    = "figure"
+script  = "models/growth_deterministic/growth_policy_linear_vs_vfi.jl"
+chapter = "ch07"
+label   = "fig:growth_policy_linear_vs_vfi"
+source  = "Own calculations"
+
+[stochastic_growth_tfp_irfs]
+kind    = "figure"
+script  = "models/growth_stochastic/stochastic_growth_tfp_irfs.jl"
+chapter = "ch07"
+label   = "fig:stochastic_growth_tfp_irfs"
+source  = "Own calculations"
+
+# Chapter 10: money in DSGE models
+
+[miu_welfare_cost_of_inflation]
+kind    = "figure"
+script  = "models/miu_money_demand/miu_welfare_cost_of_inflation.jl"
+chapter = "ch10"
+label   = "fig: c10.4.5 Welfare-Costs-of-Inflation"
+source  = "Own calculations"
+
+# Chapter 11: the New Keynesian model
+
+[nk_trend_inflation_price_dispersion]
+kind    = "figure"
+script  = "models/nk_trend_inflation/nk_trend_inflation_price_dispersion.jl"
+chapter = "ch11"
+label   = "fig: ch10 Steady-State-Inflation-Price-Dispesion"
+source  = "Own calculations"
+
+[nk_trend_inflation_marginal_cost]
+kind    = "figure"
+script  = "models/nk_trend_inflation/nk_trend_inflation_marginal_cost.jl"
+chapter = "ch11"
+label   = "fig:Steady-State-Marginal-Cost-Markup"
+source  = "Own calculations"
+
+[prior_densities]
+kind    = "figure"
+script  = "models/prior_densities/prior_densities.jl"
+chapter = "ch11"
+label   = "fig:prior_densities"
+source  = "Own calculations"
+
+# Chapter 12: determinacy and interest rate rules
+
+[nk_determinacy_region]
+kind    = "figure"
+script  = "models/nk_determinacy/nk_determinacy_region.jl"
+chapter = "ch12"
+label   = "fig:nk_determinacy_region"
+source  = "Own calculations"
+
+# Chapter 13: optimal monetary policy
+
+[nk_cost_push_transitory]
+kind    = "figure"
+script  = "models/nk_optimal_policy/nk_cost_push_transitory.jl"
+chapter = "ch13"
+label   = "fig: c13 optimal response rho=00003D0"
+source  = "Own calculations"
+
+[nk_cost_push_persistent]
+kind    = "figure"
+script  = "models/nk_optimal_policy/nk_cost_push_persistent.jl"
+chapter = "ch13"
+label   = "fig: c13 optimal response rho=00003D0.8"
+source  = "Own calculations"
+
+# Chapter 10: money, prices and interest rates
+
+[nk_optimal_taxes_debt]
+kind    = "figure"
+script  = "models/nk_taxes_debt/nk_optimal_taxes_debt.jl"
+chapter = "ch13"
+label   = "fig: c13 taxes and debt"
+source  = "Own calculations"
+
+[us_unemployment_inflation]
+kind    = "figure"
+script  = "figures/us_unemployment_inflation.jl"
+chapter = "ch10"
+label   = "fig: c10 US unemployment and inflation"
+source  = "FRED; own calculations"
+fred    = ["UNRATE", "CPIAUCSL", "USREC"]
+
+[us_output_money_correlations]
+kind    = "figure"
+script  = "figures/us_output_money_correlations.jl"
+chapter = "ch10"
+label   = "fig:Dynamic-Correlations-for-Y-Mt+j"
+source  = "FRED; own calculations, following Walsh (2010)"
+fred    = ["GDPC1", "BOGAMBSL", "M1SL", "M2SL"]
+
+[us_output_prices_rates_correlations]
+kind    = "figure"
+script  = "figures/us_output_prices_rates_correlations.jl"
+chapter = "ch10"
+label   = "fig:Dynamic-Correlations-of-Y,P,I 67-08"
+source  = "FRED; own calculations, following Walsh (2010)"
+fred    = ["GDPC1", "GDPDEF", "FEDFUNDS", "GS1", "GS10"]
+
+[us_interest_rates]
+kind    = "figure"
+script  = "figures/us_interest_rates.jl"
+chapter = "ch10"
+label   = "fig:Interest-Rates-(1967:01-2008:09)"
+source  = "FRED, following Walsh (2010)"
+fred    = ["TB3MS", "GS10", "MORTG", "BAA"]
+
+[us_detrended_money_gdp]
+kind    = "figure"
+script  = "figures/us_detrended_money_gdp.jl"
+chapter = "ch10"
+label   = "tab:Detrended-Money-and-real-GDP"
+source  = "FRED; own calculations, following Walsh (2010)"
+fred    = ["GDPC1", "M1SL", "M2SL", "USREC"]
+
+[us_interest_rates_detrended_gdp]
+kind    = "figure"
+script  = "figures/us_interest_rates_detrended_gdp.jl"
+chapter = "ch10"
+label   = "fig:Interest-Rates-and-detrended-real-GDP"
+source  = "FRED; own calculations, following Walsh (2010)"
+fred    = ["GDPC1", "FEDFUNDS", "TB3MS", "USREC"]
+
+# Chapter 9: real dynamics in the RBC model
+
+[rbc_habits_tfp_irfs]
+kind    = "figure"
+script  = "dynare/rbc_habits/rbc_habits_tfp_irfs.jl"
+chapter = "ch09"
+label   = "fig:Response-to-Technology-habits"
+source  = "Own calculations"
+
+[rbc_neutral_technology_irfs]
+kind    = "figure"
+script  = "dynare/rbc_investment_shocks/rbc_neutral_technology_irfs.jl"
+chapter = "ch09"
+label   = "fig:rbc_neutral_technology_irfs"
+source  = "Own calculations"
+
+[rbc_investment_specific_irfs]
+kind    = "figure"
+script  = "dynare/rbc_investment_shocks/rbc_investment_specific_irfs.jl"
+chapter = "ch09"
+label   = "fig:rbc_investment_specific_irfs"
+source  = "Own calculations"
+
+# Chapter 11: the New Keynesian model with Calvo pricing
+
+[nk_money_rule_productivity_irfs]
+kind    = "figure"
+script  = "dynare/nk_calvo/nk_money_rule_productivity_irfs.jl"
+chapter = "ch11"
+label   = "fig: c11 NK IRFs-to-Productivity"
+source  = "Own calculations, following Sims (2017)"
+
+[nk_money_rule_monetary_irfs]
+kind    = "figure"
+script  = "dynare/nk_calvo/nk_money_rule_monetary_irfs.jl"
+chapter = "ch11"
+label   = "fig:nk_money_rule_monetary_irfs"
+source  = "Own calculations, following Sims (2017)"
+
+[nk_taylor_rule_productivity_irfs]
+kind    = "figure"
+script  = "dynare/nk_calvo/nk_taylor_rule_productivity_irfs.jl"
+chapter = "ch11"
+label   = "fig:nk_taylor_rule_productivity_irfs"
+source  = "Own calculations, following Sims (2017)"
+
+[nk_taylor_rule_monetary_irfs]
+kind    = "figure"
+script  = "dynare/nk_calvo/nk_taylor_rule_monetary_irfs.jl"
+chapter = "ch11"
+label   = "fig:nk_taylor_rule_monetary_irfs"
+source  = "Own calculations, following Sims (2017)"
+
+# Chapter 11: US data and the natural rate of interest
+
+[us_phillips_scatter]
+kind    = "figure"
+script  = "figures/us_phillips_scatter.jl"
+chapter = "ch11"
+label   = "fig: c11 US Phillips scatter"
+source  = "FRED; own calculations, following Whelan (2016)"
+fred    = ["UNRATE", "GDPDEF"]
+
+[us_labour_share_nonfarm]
+kind    = "figure"
+script  = "figures/us_labour_share_nonfarm.jl"
+chapter = "ch11"
+label   = "fig: c11 US labour share"
+source  = "FRED"
+fred    = ["PRS85006173", "USREC"]
+
+[us_natural_rate_real_funds_rate]
+kind    = "figure"
+script  = "figures/us_natural_rate_real_funds_rate.jl"
+chapter = "ch11"
+label   = "fig: c11 actual and natural rate"
+source  = "Federal Reserve Bank of New York, following Laubach and Williams (2003)"
+
+[us_natural_rate_one_two_sided]
+kind    = "figure"
+script  = "figures/us_natural_rate_one_two_sided.jl"
+chapter = "ch11"
+label   = "fig: c11 natural rate"
+source  = "Federal Reserve Bank of New York, following Whelan (2016)"
+
+[us_trend_growth_one_two_sided]
+kind    = "figure"
+script  = "figures/us_trend_growth_one_two_sided.jl"
+chapter = "ch11"
+label   = "fig: c11 trend growth"
+source  = "Federal Reserve Bank of New York, following Whelan (2016)"
+
+[us_output_gap_laubach_williams]
+kind    = "figure"
+script  = "figures/us_output_gap_laubach_williams.jl"
+chapter = "ch11"
+label   = "fig: c11 LW output gap"
+source  = "Federal Reserve Bank of New York, following Whelan (2016)"
+
+# Chapter 15: labour market rigidities in the New Keynesian model
+
+[nk_sticky_wages_technology_irfs]
+kind    = "figure"
+script  = "models/nk_sticky_wages/nk_sticky_wages_technology_irfs.jl"
+chapter = "ch15"
+label   = "fig: c15 technology irfs"
+source  = "Own calculations"
+
+[nk_sticky_wages_monetary_irfs]
+kind    = "figure"
+script  = "models/nk_sticky_wages/nk_sticky_wages_monetary_irfs.jl"
+chapter = "ch15"
+label   = "fig: c15 monetary irfs"
+source  = "Own calculations"
+
+[nk_sticky_wages_technology_by_rigidity]
+kind    = "figure"
+script  = "models/nk_sticky_wages/nk_sticky_wages_technology_by_rigidity.jl"
+chapter = "ch15"
+label   = "fig: c15 technology irfs by rigidity"
+source  = "Own calculations"
+
+[nk_sticky_wages_monetary_by_rigidity]
+kind    = "figure"
+script  = "models/nk_sticky_wages/nk_sticky_wages_monetary_by_rigidity.jl"
+chapter = "ch15"
+label   = "fig: c15 monetary irfs by rigidity"
+source  = "Own calculations"
+
+[nk_sticky_wages_markups]
+kind    = "figure"
+script  = "models/nk_sticky_wages/nk_sticky_wages_markups.jl"
+chapter = "ch15"
+label   = "fig: c15 markups"
+source  = "Own calculations"
+
+[nk_sticky_wages_welfare_losses]
+kind    = "table"
+script  = "models/nk_sticky_wages/nk_sticky_wages_welfare_losses.jl"
+chapter = "ch15"
+label   = "tab: c15 welfare losses"
+source  = "Own calculations"
+
+# Chapter 17: credit cycles (Kiyotaki and Moore, 1997) and the basic model of Iacoviello (2005)
+
+[kiyotaki_moore_productivity_irfs]
+kind    = "figure"
+script  = "models/kiyotaki_moore/kiyotaki_moore_productivity_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 Kiyotaki-Moore irfs"
+source  = "Own calculations"
+
+[iacoviello_basic_monetary_irfs]
+kind    = "figure"
+script  = "models/iacoviello_basic/iacoviello_basic_monetary_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 Iacoviello basic irfs"
+source  = "Own calculations"
+
+[iacoviello_basic_cumulative_output]
+kind    = "figure"
+script  = "models/iacoviello_basic/iacoviello_basic_cumulative_output.jl"
+chapter = "ch17"
+label   = "fig: c17 Iacoviello basic cumulative output"
+source  = "Own calculations"
+
+[iacoviello_basic_multiplier]
+kind    = "figure"
+script  = "models/iacoviello_basic/iacoviello_basic_multiplier.jl"
+chapter = "ch17"
+label   = "fig: c17 Iacoviello basic multiplier"
+source  = "Own calculations"
+
+# Chapter 17: the financial accelerator (Bernanke, Gertler and Gilchrist, 1999)
+
+[bgg_monetary_policy_irfs]
+kind    = "figure"
+script  = "models/bgg_accelerator/bgg_monetary_policy_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 BGG monetary irfs"
+source  = "Own calculations"
+
+[bgg_productivity_permanent_irfs]
+kind    = "figure"
+script  = "models/bgg_accelerator/bgg_productivity_permanent_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 BGG permanent productivity irfs"
+source  = "Own calculations"
+
+[bgg_productivity_persistent_irfs]
+kind    = "figure"
+script  = "models/bgg_accelerator/bgg_productivity_persistent_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 BGG persistent productivity irfs"
+source  = "Own calculations"
+
+[bgg_government_spending_irfs]
+kind    = "figure"
+script  = "models/bgg_accelerator/bgg_government_spending_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 BGG government spending irfs"
+source  = "Own calculations"
+
+[bgg_net_worth_irfs]
+kind    = "figure"
+script  = "models/bgg_accelerator/bgg_net_worth_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 BGG net worth irfs"
+source  = "Own calculations"
+
+# Chapter 17: the extended model of Iacoviello (2005)
+
+[iacoviello_full_monetary_irfs]
+kind    = "figure"
+script  = "dynare/iacoviello_full/iacoviello_full_monetary_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 Iacoviello extended monetary irfs"
+source  = "Own calculations"
+
+[iacoviello_full_productivity_irfs]
+kind    = "figure"
+script  = "dynare/iacoviello_full/iacoviello_full_productivity_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 Iacoviello extended productivity irfs"
+source  = "Own calculations"
+
+[iacoviello_full_housing_irfs]
+kind    = "figure"
+script  = "dynare/iacoviello_full/iacoviello_full_housing_irfs.jl"
+chapter = "ch17"
+label   = "fig: c17 Iacoviello extended housing irfs"
+source  = "Own calculations"
+
+# Chapter 8: unemployment and vacancies
+
+[unemployment_rates_oecd]
+kind    = "figure"
+script  = "figures/unemployment_rates_oecd.jl"
+chapter = "ch08"
+label   = "fig:Historical-Unemployment-Rates"
+source  = "OECD, via FRED"
+fred    = ["LRHUTTTTEZQ156S", "LRHUTTTTUSQ156S", "LRHUTTTTJPQ156S", "LRHUTTTTFRQ156S", "LRHUTTTTITQ156S", "LRHUTTTTGBQ156S"]
+
+[us_beveridge_curve]
+kind    = "figure"
+script  = "figures/us_beveridge_curve.jl"
+chapter = "ch08"
+label   = "fig:Empirical-Evidence-for-BC"
+source  = "FRED; own calculations"
+fred    = ["JTSJOL", "CLF16OV", "UNRATE"]
+
+# Chapter 18: the housing boom and monetary policy before the financial crisis
+
+[us_house_prices]
+kind    = "figure"
+script  = "figures/us_house_prices.jl"
+chapter = "ch18"
+label   = "fig: c18 house prices"
+source  = "S&P Dow Jones Indices, via FRED"
+fred    = ["SPCS20RSA"]
+
+[us_taylor_rule_funds_rate]
+kind    = "figure"
+script  = "figures/us_taylor_rule_funds_rate.jl"
+chapter = "ch18"
+label   = "fig: c18 Taylor rule"
+source  = "FRED; own calculations, following Taylor (1993)"
+fred    = ["FEDFUNDS", "CPIAUCSL", "CPILFESL", "GDPC1", "GDPPOT", "USREC"]
+
+[us_taylor_rule_funds_rate_2000s]
+kind    = "figure"
+script  = "figures/us_taylor_rule_funds_rate_2000s.jl"
+chapter = "ch18"
+label   = "fig: c18 Taylor rule 2000s"
+source  = "FRED; own calculations, following Taylor (1993)"
+fred    = ["FEDFUNDS", "CPIAUCSL", "CPILFESL", "GDPC1", "GDPPOT", "USREC"]
+
+[us_inflation_measures_2000s]
+kind    = "figure"
+script  = "figures/us_inflation_measures_2000s.jl"
+chapter = "ch18"
+label   = "fig: c18 inflation measures"
+source  = "FRED; own calculations"
+fred    = ["CPIAUCSL", "CPILFESL", "PCEPI", "PCEPILFE"]
+
+[us_jobless_recovery]
+kind    = "figure"
+script  = "figures/us_jobless_recovery.jl"
+chapter = "ch18"
+label   = "fig: c18 jobless recovery"
+source  = "FRED; own calculations"
+fred    = ["OPHNFB", "UNRATE", "USREC"]
+
+# Chapter 18: the financial crisis: banks, leverage and central bank balance sheets
+
+[us_shadow_vs_traditional_banks]
+kind    = "figure"
+script  = "figures/us_shadow_vs_traditional_banks.jl"
+chapter = "ch18"
+label   = "fig: c18 shadow banks"
+source  = "FRED, following Pozsar, Adrian, Ashcraft and Boesky (2010)"
+fred    = ["BOGZ1FL893169105Q", "BOGZ1FL662151003Q", "BOGZ1FL404190005Q", "AGSEBMPTCMAHDFS",
+           "BOGZ1FL674190005Q", "MMMFFAQ027S", "BOGZ1FL704190005Q"]
+
+[us_market_vs_bank_based_assets]
+kind    = "figure"
+script  = "figures/us_market_vs_bank_based_assets.jl"
+chapter = "ch18"
+label   = "fig: c18 total assets 2007Q2"
+source  = "FRED"
+fred    = ["BOGZ1FL674090005Q", "BOGZ1FL664090005Q", "BOGZ1FL614090005Q", "AGSEBMPTCMAHDFS",
+           "BOGZ1FL404090005Q", "BOGZ1FL474090005Q", "BOGZ1FL754090005Q", "BOGZ1FL764090005Q"]
+
+[lehman_balance_sheet_2007]
+kind    = "figure"
+script  = "figures/lehman_balance_sheet_2007.jl"
+chapter = "ch18"
+label   = "fig: c18 Lehman balance sheet"
+source  = "Lehman Brothers, Form 10-Q for the quarter ended 31 May 2008 (SEC)"
+
+[us_broker_dealer_repos]
+kind    = "figure"
+script  = "figures/us_broker_dealer_repos.jl"
+chapter = "ch18"
+label   = "fig: c18 broker-dealer repos"
+source  = "Federal Reserve Bank of New York and FRED"
+fred    = ["BOGZ1FL664090005Q", "BOGZ1FL664190005Q"]
+
+[us_leverage_asset_growth_by_sector]
+kind    = "figure"
+script  = "figures/us_leverage_asset_growth_by_sector.jl"
+chapter = "ch18"
+label   = "fig: c18 leverage by sector"
+source  = "FRED, following Adrian and Shin (2010)"
+fred    = ["TABSHNO", "TLBSHNO", "TABSNNCB", "TLBSNNCB", "BOGZ1FL764090005Q",
+           "BOGZ1FL764190005Q", "BOGZ1FL664090005Q", "BOGZ1FL664190005Q"]
+
+[bear_stearns_cash]
+kind    = "figure"
+script  = "figures/bear_stearns_cash.jl"
+chapter = "ch18"
+label   = "fig: c18 Bear Stearns cash"
+source  = "Letter from the Chairman of the SEC to the Basel Committee, 20 March 2008"
+
+[fed_balance_sheet_composition]
+kind    = "figure"
+script  = "figures/fed_balance_sheet_composition.jl"
+chapter = "ch18"
+label   = "fig: c18 Fed balance sheet"
+source  = "FRED"
+fred    = ["WALCL", "TREAST", "TREAS1T5", "TREAS5T10", "TREAS10Y", "FEDDT", "WSHOMCB"]
+
+[central_bank_assets]
+kind    = "figure"
+script  = "figures/central_bank_assets.jl"
+chapter = "ch18"
+label   = "fig: c18 central bank assets"
+source  = "FRED"
+fred    = ["JPNASSETS", "JPNNGDP", "ECBASSETSW", "EUNNGDP", "WALCL", "GDP", "UKASSETS", "UKNGDP"]
+
+# Chapters 5, 10 and 11: vector autoregressions, and the price of oil
+
+[us_real_oil_price]
+kind    = "figure"
+script  = "figures/us_real_oil_price.jl"
+chapter = "ch05"
+label   = "fig: c5 real oil price"
+source  = "FRED, following Baumeister and Kilian (2016)"
+fred    = ["WTISPLC", "CPIAUCSL"]
+
+[var_recursive_inflation_first]
+kind    = "figure"
+script  = "models/var_monetary_policy/var_recursive_inflation_first.jl"
+chapter = "ch05"
+label   = "fig: c5 IRFs-from-Recursive"
+source  = "Own calculations, following Stock and Watson (2001)"
+fred    = ["GDPCTPI", "UNRATE", "FEDFUNDS"]
+
+[var_recursive_interest_rate_first]
+kind    = "figure"
+script  = "models/var_monetary_policy/var_recursive_interest_rate_first.jl"
+chapter = "ch05"
+label   = "fig: c5 IRFs-from-Recursive-VAR-2"
+source  = "Own calculations, following Whelan (2016)"
+fred    = ["GDPCTPI", "UNRATE", "FEDFUNDS"]
+
+[var_long_run_nontechnology_shock]
+kind    = "figure"
+script  = "models/var_technology_shocks/var_long_run_nontechnology_shock.jl"
+chapter = "ch05"
+label   = "fig: c5 Response-to-Nontechnology"
+source  = "Own calculations, following Galí (1999)"
+fred    = ["GDPC1", "HOANBS"]
+
+[var_long_run_technology_shock]
+kind    = "figure"
+script  = "models/var_technology_shocks/var_long_run_technology_shock.jl"
+chapter = "ch05"
+label   = "fig: c5 Response-to-Technology"
+source  = "Own calculations, following Galí (1999)"
+fred    = ["GDPC1", "HOANBS"]
+
+[var_monetary_policy_shock]
+kind    = "figure"
+script  = "models/var_monetary_policy/var_monetary_policy_shock.jl"
+chapter = "ch10"
+label   = "fig: CEE MP Shock"
+source  = "Own calculations, following Christiano, Eichenbaum and Evans (1999)"
+fred    = ["GDPC1", "GDPDEF", "PPICRM", "FEDFUNDS", "BOGNONBR", "EXTENDNS", "TRARR", "M1SL", "M2SL"]
+
+[var_inflation_output_autocorrelations]
+kind    = "figure"
+script  = "models/var_inflation_persistence/var_inflation_output_autocorrelations.jl"
+chapter = "ch11"
+label   = "fig: c11 VAR autocorrelations"
+source  = "Own calculations, following Fuhrer and Moore (1995)"
+fred    = ["OUTNFB", "IPDNBS", "B230RC0Q173SBEA", "TB3MS"]
+
+# Chapter 18: the liquidity model of Del Negro, Eggertsson, Ferrero and Kiyotaki (2017)
+
+[defk_convenience_yield]
+kind    = "figure"
+script  = "dynare/defk_liquidity/defk_convenience_yield.jl"
+chapter = "ch18"
+label   = "fig: c18 DEFK convenience yield"
+source  = "Own calculations, following Del Negro, Eggertsson, Ferrero and Kiyotaki (2017)"
+
+[defk_macro_responses]
+kind    = "figure"
+script  = "dynare/defk_liquidity/defk_macro_responses.jl"
+chapter = "ch18"
+label   = "fig: c18 DEFK macro responses"
+source  = "Own calculations, following Del Negro, Eggertsson, Ferrero and Kiyotaki (2017), and FRED"
+fred    = ["PCND", "PCESV", "PCDG", "GPDI", "DNDGRA3Q086SBEA", "DSERRA3Q086SBEA", "DDURRA3Q086SBEA", "GPDIC1", "GDPDEF", "FEDFUNDS"]
+
+[defk_financial_responses]
+kind    = "figure"
+script  = "dynare/defk_liquidity/defk_financial_responses.jl"
+chapter = "ch18"
+label   = "fig: c18 DEFK financial responses"
+source  = "Own calculations, following Del Negro, Eggertsson, Ferrero and Kiyotaki (2017), and FRED"
+fred    = ["HNOREMV", "BOGZ1LM165015205Q", "BOGZ1LM155111005Q", "NNBREMV", "BOGZ1LM115015205Q", "BOGZ1LM115020005Q", "NCBEILQ027S", "TLBSNNCB", "TFAABSNNCB", "FGTCMAHDNS", "FGTRREQ027S"]
+
+[defk_policy_effect]
+kind    = "figure"
+script  = "dynare/defk_liquidity/defk_policy_effect.jl"
+chapter = "ch18"
+label   = "fig: c18 DEFK Effect-of-Policy"
+source  = "Own calculations, following Del Negro, Eggertsson, Ferrero and Kiyotaki (2017)"
+
+[defk_nominal_rigidities]
+kind    = "figure"
+script  = "dynare/defk_liquidity/defk_nominal_rigidities.jl"
+chapter = "ch18"
+label   = "fig: c18 DEFK nominal rigidities"
+source  = "Own calculations, following Del Negro, Eggertsson, Ferrero and Kiyotaki (2017)"
+
+[defk_without_elb]
+kind    = "figure"
+script  = "dynare/defk_liquidity/defk_without_elb.jl"
+chapter = "ch18"
+label   = "fig: c18 DEFK without the ZLB"
+source  = "Own calculations, following Del Negro, Eggertsson, Ferrero and Kiyotaki (2017)"
+
+# Chapter 11: the estimated model of Smets and Wouters (2007)
+
+[sw_demand_shock_irfs]
+kind    = "figure"
+script  = "dynare/smets_wouters_2007/sw_demand_shock_irfs.jl"
+chapter = "ch11"
+label   = "fig: c11 SW demand shocks"
+source  = "Own calculations, following Smets and Wouters (2007)"
+
+[sw_gdp_growth_decomposition]
+kind    = "figure"
+script  = "dynare/smets_wouters_2007/sw_gdp_growth_decomposition.jl"
+chapter = "ch11"
+label   = "fig: c11 SW GDP growth"
+source  = "Own calculations, following Smets and Wouters (2007)"
+fred    = ["GDPC1", "GDPDEF", "PCEC", "FPI", "COMPNFB", "PRS85006023", "CE16OV", "CNP16OV", "FEDFUNDS"]
+
+[sw_monetary_policy_irfs]
+kind    = "figure"
+script  = "dynare/smets_wouters_2007/sw_monetary_policy_irfs.jl"
+chapter = "ch11"
+label   = "fig: c11 SW monetary policy"
+source  = "Own calculations, following Smets and Wouters (2007)"
+
+[sw_variance_decomposition]
+kind    = "figure"
+script  = "dynare/smets_wouters_2007/sw_variance_decomposition.jl"
+chapter = "ch11"
+label   = "fig: c11 SW variance decomposition"
+source  = "Own calculations, following Smets and Wouters (2007)"
+
+[sw_wage_markup_irfs]
+kind    = "figure"
+script  = "dynare/smets_wouters_2007/sw_wage_markup_irfs.jl"
+chapter = "ch11"
+label   = "fig: c11 SW wage mark-up"
+source  = "Own calculations, following Smets and Wouters (2007)"
+
+# Chapter 16: the business cycle model with disaster risk
+
+[gourio_tfp_shock_irfs]
+kind    = "figure"
+script  = "models/disaster_risk/gourio_tfp_shock_irfs.jl"
+chapter = "ch16"
+label   = "fig:Response-to-a-unit-TFP Gourio"
+source  = "Own calculations, following the January 2010 draft of Gourio (2012)"
+
+[gourio_disaster_irfs]
+kind    = "figure"
+script  = "models/disaster_risk/gourio_disaster_irfs.jl"
+chapter = "ch16"
+label   = "fig: c16 disaster types"
+source  = "Own calculations, following the January 2010 draft of Gourio (2012)"
+
+[gourio_disaster_probability_quantities]
+kind    = "figure"
+script  = "models/disaster_risk/gourio_disaster_probability_quantities.jl"
+chapter = "ch16"
+label   = "fig: c16 disaster probability quantities"
+source  = "Own calculations, following the January 2010 draft of Gourio (2012)"
+
+[gourio_disaster_probability_returns]
+kind    = "figure"
+script  = "models/disaster_risk/gourio_disaster_probability_returns.jl"
+chapter = "ch16"
+label   = "fig: c16 disaster probability returns"
+source  = "Own calculations, following the January 2010 draft of Gourio (2012)"
+
+# Chapter 11: the tables of the model of Smets and Wouters (2007)
+
+[sw_structural_parameters]
+kind    = "table"
+script  = "dynare/smets_wouters_2007/sw_structural_parameters.jl"
+chapter = "ch11"
+label   = "tab: c11 SW structural parameters"
+source  = "Smets and Wouters (2007), Table 1A, and own calculations"
+
+[sw_shock_processes]
+kind    = "table"
+script  = "dynare/smets_wouters_2007/sw_shock_processes.jl"
+chapter = "ch11"
+label   = "tab: c11 SW shock processes"
+source  = "Smets and Wouters (2007), Table 1B, and own calculations"
+
+# Chapter 9: investment adjustment costs
+
+[rbc_adjustment_costs_tfp_irfs]
+kind    = "figure"
+script  = "dynare/rbc_habits/rbc_adjustment_costs_tfp_irfs.jl"
+chapter = "ch09"
+label   = "fig:rbc_adjustment_costs_tfp_irfs"
+source  = "Own calculations"
+
+# Chapter 14: the effective lower bound
+
+[policy_rates_lower_bound]
+kind    = "figure"
+script  = "figures/policy_rates_lower_bound.jl"
+chapter = "ch14"
+label   = "fig: c14 policy rates"
+source  = "FRED"
+fred    = ["FEDFUNDS", "ECBDFR", "IUDSOIA", "IRSTCI01JPM156N"]
+
+[elb_fisher_msv_solutions]
+kind    = "figure"
+script  = "models/elb_coherency/elb_fisher_msv_solutions.jl"
+chapter = "ch14"
+label   = "fig: c14 Fisherian MSV solutions"
+source  = "Own calculations"
+
+[elb_demand_supply_kink]
+kind    = "figure"
+script  = "models/elb_coherency/elb_demand_supply_kink.jl"
+chapter = "ch14"
+label   = "fig: c14 demand and supply"
+source  = "Own calculations, following Ascari and Mavroeidis (2022)"
+
+[elb_coherency_region]
+kind    = "figure"
+script  = "models/elb_coherency/elb_coherency_region.jl"
+chapter = "ch14"
+label   = "fig: c14 coherency region"
+source  = "Own calculations, following Ascari and Mavroeidis (2022)"
+
+[elb_two_period_discretion_commitment]
+kind    = "figure"
+script  = "models/elb_two_period/elb_two_period_discretion_commitment.jl"
+chapter = "ch14"
+label   = "fig: c14 two period discretion commitment"
+source  = "Own calculations"
+
+[elb_two_period_tradeoff]
+kind    = "figure"
+script  = "models/elb_two_period/elb_two_period_tradeoff.jl"
+chapter = "ch14"
+label   = "fig: c14 two period tradeoff"
+source  = "Own calculations"
+
+[elb_two_period_rules]
+kind    = "figure"
+script  = "models/elb_two_period/elb_two_period_rules.jl"
+chapter = "ch14"
+label   = "fig: c14 two period rules"
+source  = "Own calculations"
+
+[elb_two_period_rules_table]
+kind    = "table"
+script  = "models/elb_two_period/elb_two_period_rules_table.jl"
+chapter = "ch14"
+label   = "tab: c14 two period rules"
+source  = "Own calculations"
+
+[elb_two_state_existence]
+kind    = "figure"
+script  = "models/elb_two_state/elb_two_state_existence.jl"
+chapter = "ch14"
+label   = "fig: c14 two state existence"
+source  = "Own calculations, following Nakata and Schmidt (2019)"
+
+[elb_perfect_foresight_gali]
+kind    = "figure"
+script  = "models/elb_perfect_foresight/elb_perfect_foresight_gali.jl"
+chapter = "ch14"
+label   = "fig: c14 gali"
+source  = "Own calculations, following Galí (2015)"
+
+[elb_exit_date_table]
+kind    = "table"
+script  = "models/elb_perfect_foresight/elb_exit_date_table.jl"
+chapter = "ch14"
+label   = "tab: c14 gali exit dates"
+source  = "Own calculations"
+
+[elb_two_state_discretion_commitment]
+kind    = "figure"
+script  = "models/elb_two_state/elb_two_state_discretion_commitment.jl"
+chapter = "ch14"
+label   = "fig: c14 two state discretion commitment"
+source  = "Own calculations, following Eggertsson and Woodford (2003)"
+
+[elb_two_state_paths_by_duration]
+kind    = "figure"
+script  = "models/elb_two_state/elb_two_state_paths_by_duration.jl"
+chapter = "ch14"
+label   = "fig: c14 two state paths by duration"
+source  = "Own calculations, following Eggertsson and Woodford (2003)"
+
+[elb_gradualism_policy_functions]
+kind    = "figure"
+script  = "models/elb_gradualism/elb_gradualism_policy_functions.jl"
+chapter = "ch14"
+label   = "fig: c14 gradualism policy functions"
+source  = "Own calculations, following Nakata and Schmidt (2019)"
+
+[elb_gradualism_paths]
+kind    = "figure"
+script  = "models/elb_gradualism/elb_gradualism_paths.jl"
+chapter = "ch14"
+label   = "fig: c14 gradualism paths"
+source  = "Own calculations, following Nakata and Schmidt (2019)"
+
+[forward_guidance_puzzle]
+kind    = "figure"
+script  = "models/forward_guidance/forward_guidance_puzzle.jl"
+chapter = "ch14"
+label   = "fig: c14 fg puzzle"
+source  = "Own calculations"
+
+[forward_guidance_discounting_table]
+kind    = "table"
+script  = "models/forward_guidance/forward_guidance_discounting_table.jl"
+chapter = "ch14"
+label   = "tab: c14 fg discounting"
+source  = "McKay, Nakamura and Steinsson (2017), Angeletos and Lian (2018), Gabaix (2020), and own calculations"
+
+[us_core_inflation_spf_forecast]
+kind    = "figure"
+script  = "figures/us_core_inflation_spf_forecast.jl"
+chapter = "ch14"
+label   = "fig: c14 fg core inflation forecast"
+source  = "Federal Reserve Bank of Philadelphia (Survey of Professional Forecasters; Real-Time Data Set for Macroeconomists) and FRED"
+fred    = ["USREC"]
+
+[us_gdp_growth_spf_forecast]
+kind    = "figure"
+script  = "figures/us_gdp_growth_spf_forecast.jl"
+chapter = "ch14"
+label   = "fig: c14 fg GDP growth forecast"
+source  = "Federal Reserve Bank of Philadelphia (Survey of Professional Forecasters; Real-Time Data Set for Macroeconomists) and FRED"
+fred    = ["USREC"]
+
+[us_inflation_long_run_expectations]
+kind    = "figure"
+script  = "figures/us_inflation_long_run_expectations.jl"
+chapter = "ch14"
+label   = "fig: c14 fg long-run expectations"
+source  = "Federal Reserve Bank of Philadelphia (Survey of Professional Forecasters) and FRED"
+fred    = ["CPIAUCSL", "USREC"]
+
+[forward_guidance_three_period]
+kind    = "figure"
+script  = "models/forward_guidance/forward_guidance_three_period.jl"
+chapter = "ch14"
+label   = "fig: c14 fg three period"
+source  = "Own calculations, following Nakata, Ogaki, Schmidt and Yoo (2019)"
+
+[elb_discounting_duration]
+kind    = "figure"
+script  = "models/forward_guidance/elb_discounting_duration.jl"
+chapter = "ch14"
+label   = "fig: c14 fg discounting duration"
+source  = "Own calculations, following Nakata, Ogaki, Schmidt and Yoo (2019)"
+
+[nk_elb_occbin_natural_rate_shock]
+kind    = "figure"
+script  = "dynare/nk_elb_occbin/nk_elb_occbin_natural_rate_shock.jl"
+chapter = "ch14"
+label   = "fig: c14 occbin natural rate shock"
+source  = "Own calculations"
+
+[nk_elb_occbin_shock_size]
+kind    = "figure"
+script  = "dynare/nk_elb_occbin/nk_elb_occbin_shock_size.jl"
+chapter = "ch14"
+label   = "fig: c14 occbin shock size"
+source  = "Own calculations"
+
+[elb_fiscal_multiplier_persistence]
+kind    = "figure"
+script  = "models/elb_fiscal_policy/elb_fiscal_multiplier_persistence.jl"
+chapter = "ch14"
+label   = "fig: c14 fiscal multiplier persistence"
+source  = "Own calculations"
+
+[elb_fiscal_rule_region]
+kind    = "figure"
+script  = "models/elb_fiscal_policy/elb_fiscal_rule_region.jl"
+chapter = "ch14"
+label   = "fig: c14 fiscal rule region"
+source  = "Own calculations, following Murakami, Shchapov and Zhang (2026)"
+
+[elb_shadow_rate_region]
+kind    = "figure"
+script  = "models/elb_unconventional_policy/elb_shadow_rate_region.jl"
+chapter = "ch14"
+label   = "fig: c14 shadow rate region"
+source  = "Own calculations, following Ascari and Mavroeidis (2022)"

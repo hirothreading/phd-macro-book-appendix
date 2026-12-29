@@ -1,0 +1,10 @@
+# Build output, downloaded data, and the files that Dynare writes beside a model
+/output/
+/data/fred/
+/data/spf/
+/dynare/*/*/
+!/dynare/*/results/
+/dynare/*/*.log
+/dynare/*/*.mat
+
+.DS_Store

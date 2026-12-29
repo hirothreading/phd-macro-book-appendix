@@ -1,0 +1,21 @@
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+DSGE = "6cf23378-2c47-544c-b0c3-6efefe57ca11"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+ModelConstructors = "e47e5152-bd14-11e9-1b46-c951f0a7041d"
+SMC = "c6043b28-c053-11e9-348c-19d3cb73bbb3"
+StateSpaceRoutines = "261fd431-d7e4-51f7-86ab-ce9e57fc1fff"
+
+# The registered release of DSGE.jl (1.3.0) does not install on Julia 1.12. These are the
+# commits of DSGE.jl and of three packages it needs that do.
+[sources]
+DSGE = {url = "https://github.com/FRBNY-DSGE/DSGE.jl", rev = "c09dfe881f8809f65b8c0f08a761ec6cc456a6fb"}
+ModelConstructors = {url = "https://github.com/FRBNY-DSGE/ModelConstructors.jl", rev = "b58cbd5c9f27075ce316bdd7594123a12c2c753f"}
+SMC = {url = "https://github.com/FRBNY-DSGE/SMC.jl", rev = "160aa3573849895033b06f5d3a87b6d0c95cd28a"}
+StateSpaceRoutines = {url = "https://github.com/FRBNY-DSGE/StateSpaceRoutines.jl", rev = "82a4fee1f71d1bb1c5e5bb8f46d4028f1364c02e"}
+
+[compat]
+CSV = "0.10"
+DataFrames = "1"
+julia = "1.12"

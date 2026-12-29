@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for Macroeconomics: Aggregate Fluctuations, Dynamic Stochastic General Equilibrium Models, and Monetary Economics"
+authors:
+  - family-names: Murakami
+    given-names: David
+license: MIT
+repository-code: "https://github.com/hirothreading/phd-macro-book-appendix"
